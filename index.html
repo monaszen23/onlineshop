@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Littlewear</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="nav-container">
+        <h1 class="logo">Little<span>Wear</span></h1>
+
+        <!-- MENU BARU -->
+        <ul class="nav-menu">
+           <li><a href="#" onclick="displayProducts('all'); return false;">Home</a></li>
+           <li><a href="#" onclick="displayProducts('baju'); return false;">baju</a></li>
+           <li><a href="#" onclick="displayProducts('sepatu'); return false;">sepatu</a></li>
+           <li><a href="#" onclick="displayProducts('sendal'); return false;">sendal</a></li>
+           <li><a href="#" onclick="displayProducts('topi'); return false;">topi</a></li>
+           <li><a href="#" onclick="displayProducts('kaos kaki'); return false;">kaos kaki</a></li>
+        </ul>
+
+        <div class="cart-icon" id="cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </div>
+</nav>
+
+    <!-- HOME PAGE / LANDING -->
+    <section class="homepage" id="home">
+        <div class="home-content">
+            <h2 class="promo-label">🔥Untuk hari ini saja 🔥</h2>
+            <h1>Special <span>PROMO</span></h1>
+            <p>Perlengkapan Bayi Lucu, Harga Bikin Happy ❤️</p>
+            <div class="promo-box">
+            <h2>DISKON 50%</h2>
+            <p>Hari ini aja!</p>
+            </div>
+            <button class="shop-btn">Belanja Sekarang</button>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="product-grid" id="product-display">
+            </div>
+    </main>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Keranjang Belanja</h3>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div class="cart-body" id="cart-items">
+                <p class="empty-msg">Keranjang masih kosong.</p>
+            </div>
+            <div class="modal-footer">
+                <div class="total-price">Total: Rp <span id="total-amount">0</span></div>
+                <button class="checkout-btn" onclick="checkout()">Bayar Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<footer class="footer">
+    <div class="footer-container">
+        <h2 class="logo">Little<span>Wear</span></h2>
+        <p>Outfit keren, harga bersahabat 💙</p>
+
+        <div class="footer-menu">
+            <a href="#">Baju</a>
+            <a href="#">Sepatu</a>
+            <a href="#">Sendal</a>
+            <a href="#">Topi</a>
+            <a href="#">Kaos Kaki</a>
+        </div>
+
+        <div class="social-icons">
+            <i class="fab fa-whatsapp"></i>
+            <i class="fab fa-tiktok"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+
+
+        <p class="copyright">
+            © 2026 LittleWear. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+</html>
